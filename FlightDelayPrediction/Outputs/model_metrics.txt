@@ -1,0 +1,4 @@
+Linear Regression model performance
+Target column: on_time_performance_pct
+MAE : 0.1286
+RMSE: 0.1613

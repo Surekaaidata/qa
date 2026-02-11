@@ -1,0 +1,3 @@
+Data: Store raw and processed datasets for the flight delay project.
+Scripts: Keep all Python code for data loading, feature engineering, modeling, and prediction.
+Outputs: Save generated plots, trained models, prediction files, and evaluation reports.
